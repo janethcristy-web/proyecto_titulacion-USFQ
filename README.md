@@ -126,22 +126,3 @@ pip install pandas numpy scikit-learn matplotlib seaborn scipy openpyxl
 
 ---
 
-## Fundamentación teórica
-
-El proyecto se apoya en:
-
-- **Teoría del Conflicto Social** (Collins, Marx, Coser) — la deserción como expresión de desigualdades estructurales.
-- **Teoría del Cambio** — secuencia lógica: detección temprana → intervención oportuna → apoyo personalizado → mayor permanencia.
-- **Modelos de predicción educativa con IA** — experiencias en EE.UU., Australia y Argentina como referentes.
-
----
-
-## Contexto institucional
-
-El sistema está diseñado para articularse con el **Ministerio de Educación del Ecuador (MINEDUC)** y sus fuentes de datos (incluyendo eSIGEF), con miras a un pilotaje y posterior escalabilidad nacional. La propuesta forma parte del trabajo de titulación de Maestría en el programa EDL de la Universidad San Francisco de Quito.
-
----
-
-## Licencia
-
-Proyecto académico — uso educativo y de investigación. 
