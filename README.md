@@ -1,6 +1,4 @@
 # Sistema de Alerta Temprana — Deserción Escolar Ecuador
-### Proyecto con Pipelines de Scikit-learn
-
 
 
 ---
