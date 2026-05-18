@@ -29,7 +29,7 @@ El análisis utiliza un dataset sintético de **500,000 estudiantes** con una ta
 
 ## Dataset
 
-**Archivo:** `datos_desercion_fiscal_v2_500k.xlsx`  
+**Archivo:** `datos_desercion_fiscal_v2_500k.xlsx`  (https://1drv.ms/u/c/85fff4d7d7bdae0c/IQB2bycLkOvKT7S9rmcBCjYhAQPKhBuEheUHyQCObuRB9EI?e=dd8R4I)
 **Dimensiones:** 500,000 filas × 16 columnas  
 **Variable objetivo:** `abandono` (0 = no abandona, 1 = abandona)
 
