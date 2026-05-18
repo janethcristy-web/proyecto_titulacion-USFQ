@@ -1,9 +1,7 @@
 # Sistema de Alerta Temprana — Deserción Escolar Ecuador
 ### Proyecto con Pipelines de Scikit-learn
 
-**Autora:** Janeth Cristina Castillo Jara  
-**Programa:** EDL — Beca GLM, Cohorte 11 · Universidad San Francisco de Quito  
-**Año:** 2025
+
 
 ---
 
